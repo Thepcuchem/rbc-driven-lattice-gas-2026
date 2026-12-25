@@ -1,0 +1,36 @@
+{
+  "title": "Data and code for: Nonlinear transport and cluster morphology in a driven interacting lattice gas inspired by red blood cell suspensions",
+  "upload_type": "dataset",
+  "description": "Reproducibility package supporting the Physica A manuscript 'Nonlinear transport and cluster morphology in a driven interacting lattice gas inspired by red blood cell suspensions'. Contains all 66 kinetic Monte Carlo production datasets (10^6 MCS on a 30x30x100 lattice: 36 neutral runs at e_AD=0.0 and 30 repulsive runs at e_AD=3.0), processed summary tables (Tables 1, S1, S2, and cumulative CM drift validation), C++17/OpenMP simulation source code, portable Python verification and figure-reproduction scripts, and SHA-256 checksum manifests.",
+  "creators": [
+    {
+      "name": "Sompornpisut, Pornthep",
+      "affiliation": "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand"
+    },
+    {
+      "name": "Lerttanakij, Pisit",
+      "affiliation": "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand"
+    },
+    {
+      "name": "Olson, Brian",
+      "affiliation": "School of Mathematics and Natural Sciences, University of Southern Mississippi, Hattiesburg, Mississippi, United States"
+    },
+    {
+      "name": "Pandey, Ras B.",
+      "affiliation": "School of Mathematics and Natural Sciences, University of Southern Mississippi, Hattiesburg, Mississippi, United States"
+    }
+  ],
+  "keywords": [
+    "Interacting lattice gas",
+    "Nonequilibrium steady state",
+    "Driven particulate transport",
+    "Density fronts",
+    "Cluster morphology",
+    "Kinetic Monte Carlo",
+    "Physica A"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0.0",
+  "notes": "Code is licensed under MIT (see LICENSE); datasets and figure assets are licensed under CC BY 4.0 (see DATA_LICENSE)."
+}

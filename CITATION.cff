@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this dataset or simulation code, please cite both this archive and the associated Physica A article."
+title: "Data and code for: Nonlinear transport and cluster morphology in a driven interacting lattice gas inspired by red blood cell suspensions"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-25"
+license: MIT
+repository-code: "https://github.com/Thepcuchem/rbc-driven-lattice-gas-2026"
+authors:
+  - family-names: "Sompornpisut"
+    given-names: "Pornthep"
+    affiliation: "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand"
+  - family-names: "Lerttanakij"
+    given-names: "Pisit"
+    affiliation: "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand"
+  - family-names: "Olson"
+    given-names: "Brian"
+    affiliation: "School of Mathematics and Natural Sciences, University of Southern Mississippi, Hattiesburg, Mississippi, United States"
+  - family-names: "Pandey"
+    given-names: "Ras B."
+    email: "Ras.Pandey@usm.edu"
+    affiliation: "School of Mathematics and Natural Sciences, University of Southern Mississippi, Hattiesburg, Mississippi, United States"
+keywords:
+  - "interacting lattice gas"
+  - "nonequilibrium steady state"
+  - "driven particulate transport"
+  - "density fronts"
+  - "cluster morphology"
+  - "kinetic Monte Carlo"
