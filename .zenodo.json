@@ -4,10 +4,6 @@
   "description": "Reproducibility package supporting the Physica A manuscript 'Nonlinear transport and cluster morphology in a driven interacting lattice gas inspired by red blood cell suspensions'. Contains all 66 kinetic Monte Carlo production datasets (10^6 MCS on a 30x30x100 lattice: 36 neutral runs at e_AD=0.0 and 30 repulsive runs at e_AD=3.0), processed summary tables (Tables 1, S1, S2, and cumulative CM drift validation), C++17/OpenMP simulation source code, portable Python verification and figure-reproduction scripts, and SHA-256 checksum manifests.",
   "creators": [
     {
-      "name": "Sompornpisut, Pornthep",
-      "affiliation": "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand"
-    },
-    {
       "name": "Lerttanakij, Pisit",
       "affiliation": "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand"
     },
@@ -18,6 +14,10 @@
     {
       "name": "Pandey, Ras B.",
       "affiliation": "School of Mathematics and Natural Sciences, University of Southern Mississippi, Hattiesburg, Mississippi, United States"
+    },
+    {
+      "name": "Sompornpisut, Pornthep",
+      "affiliation": "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand"
     }
   ],
   "keywords": [

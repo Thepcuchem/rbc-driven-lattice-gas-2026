@@ -3,10 +3,10 @@
 Reproducibility package (data, simulation source code, verification scripts, and figure generators) supporting the *Physica A* manuscript:
 
 > **Nonlinear transport and cluster morphology in a driven interacting lattice gas inspired by red blood cell suspensions**
-> Pornthep Sompornpisut¹, Pisit Lerttanakij¹, Brian Olson², and Ras B. Pandey²*
+> Pisit Lerttanakij¹, Brian Olson², Ras B. Pandey², and Pornthep Sompornpisut¹*
 > ¹ Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand
 > ² School of Mathematics and Natural Sciences, University of Southern Mississippi, Hattiesburg, Mississippi, United States
-> * Corresponding author: `Ras.Pandey@usm.edu`
+> * Corresponding author: `pornthep.s@chula.ac.th`
 
 ---
 
